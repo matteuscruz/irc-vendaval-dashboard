@@ -1,22 +1,26 @@
 {
- "gerado": "30/11/2026 21:07",
+ "gerado": "09/12/2026 06:27",
  "commit": "e6482d6",
  "fontes": {
-  "artifacts/feature_study/global/base_global.parquet": "92314ce9672bf1d5",
-  "artifacts/feature_study/global/previsoes_ml.parquet": "58dbe99f6e0dc9db",
-  "artifacts/feature_study/global/previsoes_lstm.parquet": "a67cf0f64ce944e3",
-  "artifacts/feature_study/global/estacoes.csv": "c3a516c0c7fb414a",
-  "artifacts/feature_study/global/revisao/significancia_rmse.csv": "d36d6bfa455f2a08",
-  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster1.nc": "5938108ea18184d8",
-  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster12.nc": "80acdb9d440188db",
-  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster2.nc": "9ebcac8794971a07",
-  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster3.nc": "a5f0a7b529ff02eb",
-  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster4.nc": "eaf2f0a2acb08cd7",
-  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster5.nc": "5f52512078691c91",
-  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster6.nc": "6f90a7fd79e5f69d",
-  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster7.nc": "6d67225a84fa728d"
+  "artifacts/feature_study/global/base_global.parquet": "59cefbaa673aa7b4",
+  "artifacts/feature_study/global/previsoes_ml.parquet": "90860a75ffea97ef",
+  "artifacts/feature_study/global/previsoes_lstm.parquet": "49a5c00ac82922d6",
+  "artifacts/feature_study/global/estacoes.csv": "6f62380e32f846e9",
+  "artifacts/feature_study/global/revisao/significancia_rmse.csv": "d9523937d3c3a92f",
+  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster1.nc": "b8a9ec2d65193ab2",
+  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster10.nc": "5221799e52acf703",
+  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster11.nc": "67740b46a319dbec",
+  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster12.nc": "59dff1d4ede843bd",
+  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster2.nc": "3fc7e7e09008adbb",
+  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster3.nc": "6a0e810c36d3e710",
+  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster4.nc": "cc27441080871d3b",
+  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster5.nc": "7da3a069d685d5ac",
+  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster6.nc": "b5e751553579f2bf",
+  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster7.nc": "e1dabd60026d5a19",
+  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster8.nc": "7e30de45e03af0d0",
+  "artifacts/feature_study/global/predicoes/por_cluster/predicoes_rajada_cluster9.nc": "20f1c769a74949b2"
  },
- "linhas_metricas": 1300,
- "estacoes": 199,
- "celulas_grade": 1119
+ "linhas_metricas": 1560,
+ "estacoes": 247,
+ "celulas_grade": 1794
 }
